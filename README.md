@@ -5,8 +5,14 @@ This project demonstrates a comprehensive data warehousing and analytics solutio
 ---
 
 ## Data Architecture
+<img width="1405" height="845" alt="DWH drawio" src="https://github.com/user-attachments/assets/dc156ed8-9efd-424e-871b-3ebc4c362f3a" />
+
+1. **Bronze Layer**: Stores raw data as-is from the source systems.Data is ingested from CSV Files into SQL Server Database.
+2. **Silver Layer**: This layer includes data cleansing, standarization and normalization procesess to prepare data for analysis.
+3. **Gold Layer**: Houses business-ready data modeled into a star schema required for reporting and analytics.
 
 ---
+
 ## Building the Data Warehouse (Data Engineering)
 
 #### Objective
